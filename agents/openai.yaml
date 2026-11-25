@@ -1,0 +1,4 @@
+interface:
+  display_name: "DealBlueprint Deck｜签约蓝图"
+  short_description: "Unified deep-blue visual system for hotel-alliance client-success decks — create, redesign, and audit editable PPT"
+  default_prompt: "Use $deal-blueprint-deck to build or optimize this deck under the sole DealBlueprint design specification."

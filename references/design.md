@@ -1,0 +1,69 @@
+# DealBlueprint Design Spec｜签约蓝图 PPT 设计规范
+
+## Positioning
+
+An enterprise deep-blue & ice-white visual system for hotel alliances and their client-success proposals. Professional, restrained, credible; system diagrams emphasize structure and connections, page skeletons emphasize non-uniform information hierarchy, and case pages let hotel photography breathe with editorial whitespace. This suite uses exactly one design language.
+
+## Visual Specification
+
+- Canvas 16:9, 12-column grid, 5.6% side margins, spacing in 8px increments; every element boundary sits on a grid column line.
+- **Palette (the only color source; picking colors by eye is forbidden)**:
+
+| Hex | Name | Usage |
+|---|---|---|
+| `#19327E` | Deep Navy | Title text, primary visual color |
+| `#185098` | Alliance Blue | Secondary headings, color blocks |
+| `#183078` | Banner Navy | Dark banners, dark blocks |
+| `#00D8E0` | Cyan Accent | Connector highlights, key emphasis (accent 1) |
+| `#00A8F8` | Azure Accent | Second emphasis (accent 2) |
+| `#80B8E8` | Sky Blue | Borders, secondary lines, muted graphics |
+| `#FAFBFD` | Ice White | Page background |
+| `#FFFFFF` | Pure White | Card fills, reverse (white) text |
+
+  At most two accents (#00D8E0/#00A8F8) per page; #80B8E8 is neutral structure color and does not count. Deprecated colors `#073FB7`, `#0B5BFF`, `#F6A800`, `#F6F9FF` are banned; any occurrence fails the gate.
+- **Gradient**: cover/section-page backgrounds only — `#D2EBFD→#ACDEFC→#FAFBFD` vertical three-stop linear gradient, always a native rectangle fill; content pages are solid color only.
+- **Fonts (one family throughout)**: Chinese defaults to PingFang SC (苹方-简); switch to Source Han Sans CN (思源黑体) only when the user names a font, requires cross-platform distribution or font embedding, or production happens off-macOS; once chosen, lock the whole suite. MiSans is banned. Latin text and numerals use Aptos, falling back to Inter.
+- **Type scale (integer tiers only)**: titles 34–40pt, secondary 22–26pt, body 16–18pt, captions ≥12pt, KPI mega number 60pt; at most two body levels.
+- **KPI number pages**: key figures at the 60pt tier with the only permitted text shadow — black 40% opacity, blur 3pt, distance 1.5pt, 45°; every other text runs shadow-free. Captions stay in the secondary tier (≤26pt).
+- **Graphics**: corner radius 8–12px, borders 1px `#80B8E8`, lines 1–1.5px; shadows only on cards (low opacity, short distance, soft edge) and KPI numbers (see above), one shared parameter set.
+
+## Layout & Diagrams
+
+One conclusion per page. Prefer the four skeletons: "conclusion + evidence", non-uniform data zones, system relationship diagrams, image-led case pages; adjacent pages change structure. System diagrams use concentric hierarchy, explicit connectors, and a single center node. Case photos crop large; text keeps editorial whitespace.
+
+## Functional Components
+
+All components draw only from the palette and type scale above; no new colors:
+
+- Page number: bottom right, caption tier (≥12pt), `#80B8E8`, on grid column lines.
+- Header / logo slot: top left, height never passes below the title tier baseline; logos stay intact — never split or distorted.
+- Tables: header filled `#19327E` with reverse white text, row lines 1px `#80B8E8`, no zebra stripes, cell padding in 8px increments.
+- Charts: primary series `#185098`, second series `#00A8F8`, gridlines `#80B8E8`, data labels in body tier (16–18pt), axis text in caption tier.
+
+## Icons, Avatars & Illustrations
+
+- **Icons (primary path)**: draw with native shapes — linear style, 1.5px strokes, palette colors only; one style across the suite. Color emoji, multicolor filled icons, and 3D icons are banned. Backup path: only when the user explicitly requests it, Mochi Sticker business-subset icons (hotel / briefcase / credit-card / bank-note / network / database / calendar / location / envelope / edit) may be used as SVG recolored to palette values; entertainment themes (food, party, pixel art) are never taken.
+- **Avatars**: unified rounded squares (8–12px) or circles; identical size and crop across the suite; missing portraits get explicit placeholders — never fabricate photos.
+- **Illustrations**: hairline thin-line style as the baseline (stroke weight matches the line spec above; themes limited to devices, connectivity, data, and empty states); always independent image objects. Decorative 3D, sticker style, and pixel style are banned.
+
+## Tools & Reference Anchors
+
+Design-time utilities and inspiration archives only; they never alter the sole palette, fonts, or style clauses:
+
+- Radix Colors (radix-ui.com/colors/custom): generate a 12-step scale from `#19327E` to verify text/background contrast; results never enter the palette.
+- Anyway.Fonts (anyway.fm/fonts): run the real copy (including rare characters) through a Chinese font specimen check before delivery.
+- SearchSystem / Designeer: taste and typography inspiration archives for future rebrands; never copy their palettes or component languages.
+
+## Boundaries
+
+Unify colors, fonts, corner radii, shadows, lines, and title baseline; key figures outrank explanatory text. Web-style buttons, colored card walls, content-page gradients, low-contrast light text, decorative 3D, and repeated layouts are banned.
+
+**Junk Prohibition List (verify item by item before delivery)**:
+1. No full-page image underlays or poster-style whole-page collages; photos and logos are always independent image objects.
+2. No multiple images stacked at the same position; clear redundant overlaps before delivery.
+3. No mixing two Chinese fonts on one line or page; MiSans at zero occurrences.
+4. No fractional font sizes; sizes come only from spec tiers.
+5. Purge unused themes, masters, layouts, and hidden objects from the file before delivery.
+6. No element boundary off the grid column lines.
+
+Never reference or blend in other templates, brand style libraries, or web component languages.
