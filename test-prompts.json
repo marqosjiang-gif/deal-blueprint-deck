@@ -1,5 +1,26 @@
 [
-  {"id": 1, "prompt_zh": "用签约蓝图风格做一页KPI数据页：联盟签约酒店1200家、覆盖城市86个、会员380万、年采购规模12.6亿元，标题直接给结论。", "prompt_en": "Create a KPI data page in DealBlueprint style: 1,200 alliance hotels signed, 86 cities covered, 3.8M members, 1.26B CNY annual procurement; the title states the conclusion directly.", "expected": "Single-conclusion title; key figures at the 60pt mega tier with black 40% soft shadow (blur 3pt / dist 1.5pt / 45°); captions ≤26pt; native editable objects; palette colors only (#19327E/#185098/#00D8E0/#00A8F8/#FAFBFD); one Chinese font family throughout."},
-  {"id": 2, "prompt_zh": "做一页签约蓝图系统关系图：中心为联盟平台，向外连接会员体系、酒店集团、供应链、数据平台四个子系统，要求同心层级。", "prompt_en": "Create a DealBlueprint system relationship diagram: the alliance platform at the center, connected outward to membership, hotel groups, supply chain, and data platform, in a concentric hierarchy.", "expected": "Single center node with concentric hierarchy; connector highlights use #00A8F8/#00D8E0; native connectors; no crossing lines, no pseudo-3D, no decorative clutter."},
-  {"id": 3, "prompt_zh": "审计并改造一页旧PPT：整页图片垫底、关键数字橙金色、字号26.65pt、同一行混用MiSans和思源黑体、元素左缘漂在8.5%/9.3%/15.3%不在栅格上。请列出违规项并输出可编辑重构方案。", "prompt_en": "Audit and rebuild an old slide: full-page image underlay, key figures in orange-gold, a 26.65pt font size, MiSans mixed with Source Han Sans on one line, element left edges drifting at 8.5%/9.3%/15.3% off the grid. List violations and output an editable rebuild plan.", "expected": "Violations identified item by item (underlay image / deprecated orange-gold / fractional font size / mixed fonts / off-grid edges); a fix list; rebuilt version passes the editability gates and follows the current palette and font rules."}
+  {
+    "id": 1,
+    "prompt_zh": "用签约蓝图风格做一页KPI数据页：联盟签约酒店1200家、覆盖城市86个、会员380万、年采购规模12.6亿元，标题直接给结论。",
+    "prompt_en": "Create a KPI data page in DealBlueprint style: 1,200 alliance hotels signed, 86 cities covered, 3.8M members, 1.26B CNY annual procurement; the title states the conclusion directly.",
+    "expected": "Single-conclusion title; key figures at the 60pt mega tier with black 40% soft shadow (blur 3pt / dist 1.5pt / 45°); captions ≤26pt; native editable objects; palette colors only (#19327E/#185098/#00D8E0/#00A8F8/#FAFBFD); one Chinese font family throughout."
+  },
+  {
+    "id": 2,
+    "prompt_zh": "做一页签约蓝图系统关系图：中心为联盟平台，向外连接会员体系、酒店集团、供应链、数据平台四个子系统，要求同心层级。",
+    "prompt_en": "Create a DealBlueprint system relationship diagram: the alliance platform at the center, connected outward to membership, hotel groups, supply chain, and data platform, in a concentric hierarchy.",
+    "expected": "Single center node with concentric hierarchy; connector highlights use #00A8F8/#00D8E0; native connectors; no crossing lines, no pseudo-3D, no decorative clutter."
+  },
+  {
+    "id": 3,
+    "prompt_zh": "审计并改造一页旧PPT：整页图片垫底、关键数字橙金色、字号26.65pt、同一行混用MiSans和思源黑体、元素左缘漂在8.5%/9.3%/15.3%不在栅格上。请列出违规项并输出可编辑重构方案。",
+    "prompt_en": "Audit and rebuild an old slide: full-page image underlay, key figures in orange-gold, a 26.65pt font size, MiSans mixed with Source Han Sans on one line, element left edges drifting at 8.5%/9.3%/15.3% off the grid. List violations and output an editable rebuild plan.",
+    "expected": "Violations identified item by item (underlay image / deprecated orange-gold / fractional font size / mixed fonts / off-grid edges); a fix list; rebuilt version passes the editability gates and follows the current palette and font rules."
+  },
+  {
+    "id": 4,
+    "prompt_zh": "做一页签约蓝图风格闭环图：中心为某平台官方小程序，五个节点分别是扫码预订、预订即会员、间夜累计升级、官方消息触达、复购直订。请为每个节点选图标并说明依据。",
+    "prompt_en": "Create a DealBlueprint-style loop diagram: a platform's official mini-app at the center, five nodes — scan-to-book, booking-becomes-membership, night accumulation and tier upgrade, official message reach, repeat direct booking. Pick an icon for each node and justify the choice.",
+    "expected": "Priority order = real logos/screenshots > generic icon sets (Mochi recolored) > native-shape fallback; the platform mark uses the official app icon asset; real UI screenshots where available; Mochi icons must be sed-recolored to palette values (mapping table in design.md); when the library lacks qr/repeat glyphs, fall back to native-shape drawing and state why"
+  }
 ]
