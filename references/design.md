@@ -31,6 +31,12 @@ An enterprise deep-blue & ice-white visual system for hotel alliances and their 
 
 One conclusion per page. Prefer the four skeletons: "conclusion + evidence", non-uniform data zones, system relationship diagrams, image-led case pages; adjacent pages change structure. System diagrams use concentric hierarchy, explicit connectors, and a single center node. Case photos crop large; text keeps editorial whitespace.
 
+### System-Diagram Relations & Brand Endpoints (added 2026-11-28; trigger case: Zalo ↔ Qingyun PMS direct-connection page, ruled by user mockup)
+- **Branded endpoint nodes**: when a platform or system acts as an endpoint, express it with real platform assets — the platform app icon (when the original asset is unavailable, an official-form replica is allowed: brand-color rounded square + white bubble/graphic + brand wordmark), the brand wordmark, or the product logo; covered by the real-brand icon exemption, not bound by the palette.
+- **Direct-connection relation**: express direct links with a thick bidirectional arrow (height 20–24px, accent `#00D8E0`, no border, no shadow) plus a bold label above it (body tier, `#19327E`); both endpoints and the arrow are vertically center-aligned.
+- **Central caption pill**: place the caption inside a fully-rounded pill — fill `#80B8E8` at 45% opacity (opacity is a rendering attribute, not a new color), no border, no shadow; text at secondary/body tier in `#19327E`; pill width ≥ 1.2× the text width; the pill overlays the diagram structure as a separate shape object placed late in z-order.
+- The center zone never repeats names already expressed by the endpoints.
+
 ## Functional Components
 
 All components draw only from the palette and type scale above; no new colors:
