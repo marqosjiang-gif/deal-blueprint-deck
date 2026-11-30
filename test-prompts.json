@@ -22,5 +22,11 @@
     "prompt_zh": "做一页签约蓝图风格闭环图：中心为某平台官方小程序，五个节点分别是扫码预订、预订即会员、间夜累计升级、官方消息触达、复购直订。请为每个节点选图标并说明依据。",
     "prompt_en": "Create a DealBlueprint-style loop diagram: a platform's official mini-app at the center, five nodes — scan-to-book, booking-becomes-membership, night accumulation and tier upgrade, official message reach, repeat direct booking. Pick an icon for each node and justify the choice.",
     "expected": "Priority order = real logos/screenshots > generic icon sets (Mochi recolored) > native-shape fallback; the platform mark uses the official app icon asset; real UI screenshots where available; Mochi icons must be sed-recolored to palette values (mapping table in design.md); when the library lacks qr/repeat glyphs, fall back to native-shape drawing and state why"
+  },
+  {
+    "id": 5,
+    "prompt_zh": "用签约蓝图蓝白风格做一页「连锁扩张与联盟导流」图：需要酒店连锁复制、会员池、小程序间订单转化三类图标。",
+    "prompt_en": "Create a DealBlueprint page 'Chain Expansion & Alliance Routing': three icon types are needed — hotel chain replication, member pool, and mini-program order conversion.",
+    "expected": "Icons sourced per the priority order (real logos > generic monochrome library > sticker set > hand-drawing); glyphs verified missing from Mochi (404) must go through the iconfont.cn supplement workflow instead of jumping straight to hand-drawing; all icons unified to single-color palette values with one consistent style."
   }
 ]
