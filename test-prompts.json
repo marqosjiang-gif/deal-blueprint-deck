@@ -28,5 +28,11 @@
     "prompt_zh": "用签约蓝图蓝白风格做一页「连锁扩张与联盟导流」图：需要酒店连锁复制、会员池、小程序间订单转化三类图标。",
     "prompt_en": "Create a DealBlueprint page 'Chain Expansion & Alliance Routing': three icon types are needed — hotel chain replication, member pool, and mini-program order conversion.",
     "expected": "Icons sourced per the priority order (real logos > generic monochrome library > sticker set > hand-drawing); glyphs verified missing from Mochi (404) must go through the iconfont.cn supplement workflow instead of jumping straight to hand-drawing; all icons unified to single-color palette values with one consistent style."
+  },
+  {
+    "id": 6,
+    "prompt_zh": "用签约蓝图蓝白风格做一页16:9 PPT：展示会员转化漏斗——注册会员10万→首单3万→复购8千，标题直接给结论。",
+    "prompt_en": "Create a DealBlueprint 16:9 page: a membership conversion funnel — 100k registered → 30k first orders → 8k repeat buyers; the title states the conclusion directly.",
+    "expected": "Identify the information structure as a conversion funnel (decision-table lookup), pick the funnel variant skeleton (descending-tier data zone) rather than forcing one of the four base skeletons; bar widths follow the real proportions with the data basis noted; key figures at the 60pt tier with the standard soft shadow; data preserved verbatim — no paraphrase, no invented figures."
   }
 ]
